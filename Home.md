@@ -1,5 +1,7 @@
 # GIM IM SDK (Flutter) 使用文档
 
+[**中文**](Home) | [English](Home-EN)
+
 欢迎使用 **GIM IM SDK (Flutter)** —— 基于 TCP + Protobuf + Varint32 构建、开箱即用、与 [gim-sdk-java](https://github.com/gogym/gim-sdk-java) 服务端协议完全对齐的 Flutter IM **客户端** SDK。
 
 ## 简介
@@ -102,7 +104,7 @@ service.send(PacketCodec.buildSingleChatMsg(
 
 ## 许可证
 
-Apache License 2.0，详见项目根目录 [LICENSE](../LICENSE)。每个源码文件顶部均包含 Apache 2.0 协议头与作者声明。
+Apache License 2.0，详见项目根目录 [LICENSE](https://github.com/gogym/gim-sdk-flutter/blob/main/LICENSE)。每个源码文件顶部均包含 Apache 2.0 协议头与作者声明。
 
 ## 作者
 
